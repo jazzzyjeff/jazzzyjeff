@@ -3,7 +3,9 @@
 **Senior Platform / Site Reliability / DevSecOps / Agentic AI Engineer** (Contract)
 
 📍 **Location:** Leicester, UK (remote / hybrid)
+
 ✉️ **Email:** [work@jazzytoor.com](mailto:work@jazzytoor.com)
+
 🔗 **Links:** [LinkedIn](https://www.linkedin.com/in/jazzy-jeff/) · [GitHub](https://github.com/jazzzyjeff)
 
 ---
@@ -57,6 +59,7 @@ My recent work focuses on **production agentic AI**: multi-agent systems on Amaz
 ### MSQ DX (Client: Vodafone) | Senior Agentic Engineer
 
 **Dates:** June 2026 – Present · Contract
+
 **Main Disciplines:** Agentic AI, AWS, MCP, Security, Observability
 
 **Key Achievements:**
@@ -72,6 +75,7 @@ My recent work focuses on **production agentic AI**: multi-agent systems on Amaz
 ### MSQ DX | Senior Cloud Systems Engineer
 
 **Dates:** February 2026 – April 2026 · Contract
+
 **Main Disciplines:** Azure, Terraform / Terragrunt, CI/CD, DevSecOps, Azure AI
 
 **Key Achievements:**
@@ -86,6 +90,7 @@ My recent work focuses on **production agentic AI**: multi-agent systems on Amaz
 ### Gateway Housing Association | Cloud Architect
 
 **Dates:** February 2024 – November 2025 · Contract
+
 **Main Disciplines:** Azure Architecture, Cloud Migration, Governance, CI/CD, Azure AI
 
 **Key Achievements:**
@@ -102,6 +107,7 @@ My recent work focuses on **production agentic AI**: multi-agent systems on Amaz
 ### Vodafone | Senior Security Site Reliability Engineer
 
 **Dates:** April 2022 – October 2023 · Permanent (promoted from Security SRE)
+
 **Main Disciplines:** AWS, Security Engineering, DevSecOps, Kubernetes, Terraform, Team Leadership
 
 **Key Achievements:**
@@ -122,6 +128,7 @@ My recent work focuses on **production agentic AI**: multi-agent systems on Amaz
 ### Vodafone | Security Site Reliability Engineer
 
 **Dates:** March 2021 – March 2022 · Permanent
+
 **Main Disciplines:** AWS, Security Engineering, Terraform, Observability
 
 - Promoted to Senior Security SRE in April 2022 (see above for the work across both roles).
@@ -131,6 +138,7 @@ My recent work focuses on **production agentic AI**: multi-agent systems on Amaz
 ### MMT Digital | Cloud Systems Engineer
 
 **Dates:** September 2019 – February 2021 · Permanent
+
 **Main Disciplines:** Azure (AKS), AWS, Terraform, Helm, Automation
 
 **Key Achievements:**
@@ -146,6 +154,7 @@ My recent work focuses on **production agentic AI**: multi-agent systems on Amaz
 ### Vodafone (via MMT Digital) | Site Reliability Engineer
 
 **Dates:** June 2019 – September 2019
+
 **Main Disciplines:** AWS, Datadog, PagerDuty, Terraform, CloudFormation, SRE Practices
 
 **Key Achievements:**
@@ -163,6 +172,7 @@ My recent work focuses on **production agentic AI**: multi-agent systems on Amaz
 ### Vodafone (via MMT Digital) | DevOps Engineer
 
 **Dates:** November 2018 – June 2019
+
 **Main Disciplines:** AWS, CI/CD, Automation, Developer Support
 
 **Key Achievements:**

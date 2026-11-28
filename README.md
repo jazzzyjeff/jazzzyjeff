@@ -5,8 +5,11 @@
 I build reliable, secure, automated cloud platforms on **AWS** and **Azure**. That covers Infrastructure as Code, Kubernetes, CI/CD, observability and security guardrails, and more recently production agentic AI on Amazon Bedrock AgentCore. I focus on self-service tooling that cuts toil and helps engineering teams ship faster.
 
 📍 Leicester, UK · open to remote / hybrid across the UK
+
 💼 Currently: **Senior Agentic Engineer** (contract) at MSQ DX, client Vodafone
+
 🏆 Best Cloud Access Security Broker (Cloud Excellence Awards 2022) · Best Use of DevOps Technology (DevOps Industry Awards 2019)
+
 🎓 BSc Computer Science, First Class Honours, De Montfort University
 
 📄 **[View my full CV →](CV.md)**
