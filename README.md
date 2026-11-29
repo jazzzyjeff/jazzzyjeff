@@ -1,6 +1,6 @@
 # Hi, I'm Jazz 👋
 
-**Platform · SRE · DevSecOps · Agentic AI** — contract engineer based in Leicester, UK
+**Platform · SRE · DevSecOps · Agentic AI**
 
 I build reliable, secure, automated cloud platforms on **AWS** and **Azure**. That covers Infrastructure as Code, Kubernetes, CI/CD, observability and security guardrails, and more recently enterprise AI platforms and production agentic AI. I focus on self-service tooling that cuts toil and helps engineering teams ship faster.
 
