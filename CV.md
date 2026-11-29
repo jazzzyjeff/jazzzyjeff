@@ -14,9 +14,7 @@
 
 ## Professional Summary
 
-Senior platform and site reliability engineer with 7+ years building reliable, secure and automated cloud platforms across **AWS**, **Azure** and **GCP**. I specialise in modular Infrastructure as Code (Terraform / Terragrunt), Kubernetes, CI/CD automation and observability, and I have a strong security background. I led a Security SRE team at Vodafone, embedded DevSecOps across delivery pipelines and maintained PCI-DSS and CIS compliance.
-
-My recent work covers **regulated-sector platform engineering** (an enterprise Azure AI Foundry platform and Azure Policy governance as code at a UK bank) and **production agentic AI** (multi-agent systems on Amazon Bedrock AgentCore, MCP tool servers, guardrails and end-to-end distributed tracing). Throughout my career I have built self-service tooling that cuts operational toil, speeds up delivery and lets engineering teams ship without depending on a central platform team.
+Senior Site Reliability and Platform Engineer with expertise in building reliable, secure and automated cloud platforms across AWS and Azure. Experienced in Infrastructure as Code, Kubernetes, CI/CD automation and observability. More recently focused on agentic AI, building production multi-agent systems and enterprise AI platforms with Amazon Bedrock AgentCore, Azure AI Foundry and MCP, with security and guardrails built in. Passionate about enabling engineering teams through self-service tooling, reducing operational toil and improving platform reliability.
 
 ## Key Skills & Technologies
 
@@ -33,7 +31,7 @@ My recent work covers **regulated-sector platform engineering** (an enterprise A
 
 | Category | Technologies |
 |---|---|
-| Cloud Platforms | AWS, Azure, GCP (Cloud Run, IAM, VPC Service Controls, workload identity federation) |
+| Cloud Platforms | AWS, Azure |
 | Infrastructure as Code | Terraform, Terragrunt, CloudFormation, AWS CDK (TypeScript), Ansible, ARM Templates |
 | Containers & Orchestration | Docker, Kubernetes, AWS EKS, AWS ECS, AKS, Helm, KEDA, Karpenter |
 | CI/CD & Automation | GitHub Actions, Azure DevOps, Bash, Python, Go, AWS Lambda, Step Functions, Azure Functions |

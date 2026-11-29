@@ -2,7 +2,7 @@
 
 **Platform · SRE · DevSecOps · Agentic AI** — contract engineer based in Leicester, UK
 
-I build reliable, secure, automated cloud platforms on **AWS**, **Azure** and **GCP**. That covers Infrastructure as Code, Kubernetes, CI/CD, observability and security guardrails, and more recently enterprise AI platforms and production agentic AI. I focus on self-service tooling that cuts toil and helps engineering teams ship faster.
+I build reliable, secure, automated cloud platforms on **AWS** and **Azure**. That covers Infrastructure as Code, Kubernetes, CI/CD, observability and security guardrails, and more recently enterprise AI platforms and production agentic AI. I focus on self-service tooling that cuts toil and helps engineering teams ship faster.
 
 📍 Leicester, UK · open to remote / hybrid across the UK
 
@@ -17,7 +17,7 @@ I build reliable, secure, automated cloud platforms on **AWS**, **Azure** and **
 ## 🧰 Core Expertise
 
 **Platform & Cloud**
-- AWS (EKS, ECS, Lambda, Step Functions, Organizations), Azure (AKS, Functions, management groups, Policy) and GCP (Cloud Run, IAM, VPC Service Controls)
+- AWS (EKS, ECS, Lambda, Step Functions, Organizations) and Azure (AKS, Functions, management groups, Policy)
 - Terraform / Terragrunt module libraries, CloudFormation, AWS CDK, Ansible
 - Governance as code: Azure Policy definitions, initiatives and assignments managed at management-group level
 - Cloud migrations: 30+ on-prem servers moved to Azure with IaC and serverless patterns
@@ -43,7 +43,6 @@ I build reliable, secure, automated cloud platforms on **AWS**, **Azure** and **
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
