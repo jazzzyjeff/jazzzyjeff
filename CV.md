@@ -8,6 +8,8 @@
 
 🔗 **Links:** [LinkedIn](https://www.linkedin.com/in/jazzy-jeff/) · [GitHub](https://github.com/jazzzyjeff)
 
+📄 **Download:** [Short CV (PDF)](https://github.com/jazzzyjeff/jazzzyjeff/releases/latest/download/cv.pdf) · [Full CV (PDF)](https://github.com/jazzzyjeff/jazzzyjeff/releases/latest/download/cv-full.pdf)
+
 ---
 
 ## Professional Summary
