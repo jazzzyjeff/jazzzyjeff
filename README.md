@@ -6,8 +6,6 @@ I build reliable, secure, automated cloud platforms on **AWS**, **Azure** and **
 
 📍 Leicester, UK · open to remote / hybrid across the UK
 
-💼 Currently: **Senior Platform Engineer** (contract) at Allica Bank · **Senior Agentic Engineer** (contract) at MSQ DX, client Vodafone
-
 🏆 Best Cloud Access Security Broker (Cloud Excellence Awards 2022) · Best Use of DevOps Technology (DevOps Industry Awards 2019)
 
 🎓 BSc Computer Science, First Class Honours, De Montfort University
