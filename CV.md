@@ -12,9 +12,9 @@
 
 ## Professional Summary
 
-Senior platform and site reliability engineer with 7+ years building reliable, secure and automated cloud platforms across **AWS** and **Azure**. I specialise in modular Infrastructure as Code (Terraform / Terragrunt), Kubernetes, CI/CD automation and observability, and I have a strong security background. I led a Security SRE team at Vodafone, embedded DevSecOps across delivery pipelines and maintained PCI-DSS and CIS compliance.
+Senior platform and site reliability engineer with 7+ years building reliable, secure and automated cloud platforms across **AWS**, **Azure** and **GCP**. I specialise in modular Infrastructure as Code (Terraform / Terragrunt), Kubernetes, CI/CD automation and observability, and I have a strong security background. I led a Security SRE team at Vodafone, embedded DevSecOps across delivery pipelines and maintained PCI-DSS and CIS compliance.
 
-My recent work focuses on **production agentic AI**: multi-agent systems on Amazon Bedrock AgentCore, MCP tool servers, guardrails and end-to-end distributed tracing. Throughout my career I have built self-service tooling that cuts operational toil, speeds up delivery and lets engineering teams ship without depending on a central platform team.
+My recent work covers **regulated-sector platform engineering** (an enterprise Azure AI Foundry platform and Azure Policy governance as code at a UK bank) and **production agentic AI** (multi-agent systems on Amazon Bedrock AgentCore, MCP tool servers, guardrails and end-to-end distributed tracing). Throughout my career I have built self-service tooling that cuts operational toil, speeds up delivery and lets engineering teams ship without depending on a central platform team.
 
 ## Key Skills & Technologies
 
@@ -22,6 +22,8 @@ My recent work focuses on **production agentic AI**: multi-agent systems on Amaz
 
 - ✅ **Award-winning**: Best Cloud Access Security Broker (2022) and Best Use of DevOps Technology (2019)
 - ✅ **Migration**: moved 30+ on-prem servers to Azure, cutting provisioning time from days to minutes
+- ✅ **AI platform**: multi-tenant Azure AI Foundry platform serving 12 teams across non-production and production
+- ✅ **Governance as code**: Azure Policy security baselines managed at management-group level
 - ✅ **Enablement**: built platforms and tooling that support 20+ engineering teams
 - ✅ **Leadership**: led and mentored a Security SRE team and junior SREs
 
@@ -29,14 +31,15 @@ My recent work focuses on **production agentic AI**: multi-agent systems on Amaz
 
 | Category | Technologies |
 |---|---|
-| Cloud Platforms | AWS, Azure |
+| Cloud Platforms | AWS, Azure, GCP (Cloud Run, IAM, VPC Service Controls, workload identity federation) |
 | Infrastructure as Code | Terraform, Terragrunt, CloudFormation, AWS CDK (TypeScript), Ansible, ARM Templates |
 | Containers & Orchestration | Docker, Kubernetes, AWS EKS, AWS ECS, AKS, Helm, KEDA, Karpenter |
 | CI/CD & Automation | GitHub Actions, Azure DevOps, Bash, Python, Go, AWS Lambda, Step Functions, Azure Functions |
 | Monitoring, Alerting & Incident Management | Datadog (APM, dashboards, monitors), AWS CloudWatch, Azure Application Insights, OpenTelemetry, PagerDuty |
+| SIEM & Security Operations | Microsoft Sentinel, Log Analytics, KQL, Data Collection Rules, Cloudflare Logpush |
 | DevSecOps & Security | Trivy, Mend, Conftest, TFLint, Gitleaks, SonarQube, Qualys, InsightsCloudSec, TrendMicro, Security Hub, IAM Access Analyzer, SCPs, Azure Policy, PIM |
-| WAF & Edge | F5, Cloudflare (incl. Zero Trust Access), Imperva, AWS WAF |
-| Agentic AI | Amazon Bedrock AgentCore (Runtime, Gateway, Memory), Bedrock Guardrails, Model Context Protocol (MCP), Azure OpenAI / AI Foundry |
+| WAF & Edge | F5, Cloudflare (incl. Zero Trust Access), Imperva, AWS WAF, Azure Application Gateway, Azure Front Door |
+| Agentic AI | Amazon Bedrock AgentCore (Runtime, Gateway, Memory), Bedrock Guardrails, Cedar, Model Context Protocol (MCP), Azure AI Foundry (Agent Service), Azure OpenAI, Azure API Management AI gateway |
 | Compliance | PCI-DSS, CIS Benchmarks |
 | Operating Systems | Linux, Windows |
 | Soft Skills | Leadership, Mentoring, Coaching, Incident Management, Stakeholder Communication, Problem Solving |
@@ -56,6 +59,23 @@ My recent work focuses on **production agentic AI**: multi-agent systems on Amaz
 
 ## Career History
 
+### Allica Bank | Senior Platform Engineer
+
+**Dates:** July 2026 – Present · Contract
+
+**Main Disciplines:** Azure AI Foundry, AI Platform Engineering, Azure Policy, Cloud Governance, Terraform / Terragrunt, Azure Networking, API Management
+
+**Key Achievements:**
+
+- Built and ran a multi-tenant Azure AI Foundry platform as Terragrunt stacks, onboarding 12 business teams across non-production and production through code.
+- Delivered private agent networking with VNet injection and Application Gateway, then migrated the platform to a new Azure region.
+- Fronted the platform with an Azure API Management AI gateway, with per-team model quotas and pipeline-driven agent evaluations.
+- Codified responsible-AI controls in Terraform, including content-safety filters, Purview integration and MCP tool connections.
+- Designed a new Azure Policy governance-as-code repository at management-group level, replacing duplicated per-environment config.
+- Enforced security baselines through policy, including Key Vault certificates, storage TLS and versioning, and SQL diagnostic streaming to the SIEM.
+
+---
+
 ### MSQ DX (Client: Vodafone) | Senior Agentic Engineer
 
 **Dates:** June 2026 – Present · Contract
@@ -68,6 +88,7 @@ My recent work focuses on **production agentic AI**: multi-agent systems on Amaz
 - Developed Model Context Protocol (MCP) tool servers for Datadog, Azure DevOps and GitHub, deployed as containerised AgentCore Runtime gateway targets.
 - Secured agent ingress with Cloudflare Zero Trust Access, AWS WAF, and API Gateway usage plans with custom Lambda authorizers.
 - Hardened LLM agents with Bedrock Guardrails, PII redaction and least-privilege IAM across Runtime, Gateway and inference profiles.
+- Enforced per-tool authorisation at the AgentCore Gateway with Cedar policies bound to each agent's IAM role.
 - Instrumented the agent stack with end-to-end distributed tracing, propagating W3C trace context through AgentCore Gateway into Lambda MCP targets so agent, gateway and tool spans correlate in Datadog APM.
 
 ---
@@ -208,3 +229,4 @@ Football, Formula 1, UFC, the gym, cars and the automotive world, and music.
 ---
 
 *Last updated: November 2026*
+
