@@ -12,7 +12,7 @@ I build reliable, secure, automated cloud platforms on **AWS**, **Azure** and **
 
 🎓 BSc Computer Science, First Class Honours, De Montfort University
 
-📄 **[View my full CV →](CV.md)**
+📄 **[View my full CV →](CV.md)** · **[Download PDF ↓](https://github.com/jazzzyjeff/jazzzyjeff/releases/latest/download/cv.pdf)**
 
 ---
 

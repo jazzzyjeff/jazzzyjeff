@@ -1,0 +1,101 @@
+@page { size: A4; margin: 12mm 14mm; }
+
+:root {
+  --ink: #1a1a1a;
+  --muted: #5f6368;
+  --rule: #d7d9dc;
+  --accent: #1a1a1a;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--ink);
+  font: 8.6pt/1.42 Inter, "Helvetica Neue", Arial, sans-serif;
+}
+
+a { color: inherit; text-decoration: none; }
+strong { font-weight: 600; }
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 8px;
+}
+h1 { margin: 0; font-size: 22pt; font-weight: 700; letter-spacing: -0.01em; line-height: 1.1; }
+.title { margin-top: 4px; font-size: 11.5pt; font-weight: 600; color: #3c4043; }
+tr { break-inside: avoid; }
+.contact { list-style: none; margin: 2px 0 0; padding: 0; font-size: 8.2pt; }
+.contact li { display: flex; align-items: center; gap: 6px; line-height: 1.6; white-space: nowrap; }
+.contact .icon { width: 11px; height: 11px; color: var(--muted); flex: none; }
+
+.summary p { margin: 0 0 5px; color: #2b2b2b; }
+
+/* Section headings: icon + E X P E R I E N C E + rule */
+section { margin-top: 11px; }
+section h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 7px;
+  font-size: 10pt;
+  font-weight: 500;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  break-after: avoid;
+}
+section h2::after { content: ""; flex: 1; border-top: 1px solid var(--accent); }
+section h2 .icon { width: 15px; height: 15px; flex: none; }
+
+/* Experience timeline */
+.timeline { position: relative; margin: 0; padding: 0 0 0 16px; list-style: none; }
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 4px; top: 4px; bottom: 4px;
+  border-left: 1.5px solid var(--ink);
+}
+.role { position: relative; margin-bottom: 7px; break-inside: avoid; }
+.role::before, .edu li::before {
+  content: "";
+  position: absolute;
+  left: -15.5px; top: 3px;
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: var(--ink);
+}
+.role h3 { margin: 0; font-size: 10pt; font-weight: 600; }
+.role .meta { font-size: 7.8pt; color: var(--muted); margin: 1px 0 3px; }
+.role ul { margin: 0; padding-left: 13px; }
+.role li { margin: 0 0 2px; }
+
+.edu li { position: relative; margin-bottom: 3px; }
+
+/* Skills table */
+table { width: 100%; border-collapse: collapse; font-size: 8.2pt; }
+th, td { padding: 4px 6px; border-bottom: 1px solid var(--rule); vertical-align: top; text-align: left; }
+th { width: 30%; font-weight: 500; }
+tr:last-child th, tr:last-child td { border-bottom: 0; }
+
+/* Awards + Certification side by side */
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.pair section { margin-top: 11px; }
+ul.plain { list-style: none; margin: 0; padding: 0; }
+ul.plain li { margin-bottom: 4px; }
+
+.keep { break-inside: avoid; }
+
+/* Short version: slightly tighter so it fits on two pages */
+body.short { line-height: 1.36; }
+body.short section, body.short .pair section { margin-top: 8px; }
+body.short .role { margin-bottom: 5px; }
+body.short th, body.short td { padding: 2.5px 6px; }
+

@@ -1,0 +1,73 @@
+name: CV PDF
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - CV.md
+      - cv-pdf/**
+      - .github/workflows/cv.yaml
+  pull_request:
+    paths:
+      - CV.md
+      - cv-pdf/**
+      - .github/workflows/cv.yaml
+  workflow_dispatch:
+
+concurrency:
+  group: cv-pdf-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout Source
+        uses: actions/checkout@v6
+
+      - name: Build PDFs
+        run: |
+          python3 cv-pdf/build.py --short --out cv.pdf
+          python3 cv-pdf/build.py --out cv-full.pdf
+
+      - name: Check No Phone Number
+        run: |
+          if grep -aEq '\+44 ?7|07[0-9]{3} ?[0-9]{6}|tel:' cv-pdf/out/*.html; then
+            echo "::error::A phone number was found in the generated CV"
+            exit 1
+          fi
+
+      - name: Publish Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: cv
+          path: |
+            cv.pdf
+            cv-full.pdf
+
+  release:
+    runs-on: ubuntu-latest
+    needs: build
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    steps:
+      - name: Download Artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: cv
+
+      - name: Publish Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          notes="Latest CV, built from ${GITHUB_SHA::7} on $(date -u +%Y-%m-%d)."
+          if gh release view cv >/dev/null 2>&1; then
+            gh release upload cv cv.pdf cv-full.pdf --clobber
+            gh release edit cv --notes "$notes" --latest
+          else
+            gh release create cv cv.pdf cv-full.pdf --title "CV" --notes "$notes" --latest
+          fi
